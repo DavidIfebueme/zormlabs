@@ -1,8 +1,13 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, Squiggle } from "@/components/Doodles";
 import { InkPad } from "@/components/InkPad";
 import { formatPostDate, getAllPosts } from "@/lib/posts";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const terminalLines = [
   "$ zatboard write \\",

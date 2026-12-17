@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>zormlabs — design directions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-variant="notebook" data-clean="0">
+  <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="squiggle" viewBox="0 0 240 12" preserveAspectRatio="none">
+        <path d="M3 7.5C23 2.8 38 11 57 6.6c17-3.9 31 2.7 50 1.2 22-1.8 34-5.6 55-1.6 16 3 33-1 47-2.4 11-1.1 20-.2 30 2.4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="arrow-down" viewBox="0 0 64 84">
+        <path d="M44 5C20 22 12 48 31 72M31 72c-5-7-12-13-21-16M31 72c7-5 15-7 26-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="arrow-curl" viewBox="0 0 120 62">
+        <path d="M4 12c30 1 57 9 74 30 6 7 12 11 27 13M105 55c-5 0-11 0-17 2M105 55c-3-5-8-10-14-13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="asterisk" viewBox="0 0 40 40">
+        <path d="M20 5c.5 10 .8 20 .3 30M6 12c9 5 18 10 28 16M34 11c-9 6-18 12-27 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="check" viewBox="0 0 32 32">
+        <path d="M5 17c4 3 7 7 9 11 4-10 9-18 15-25" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="proto-bar" role="navigation" aria-label="Design direction">
+    <span class="proto-label">direction</span>
+    <button type="button" data-variant-btn="notebook">1 · notebook <em>recommended</em></button>
+    <button type="button" data-variant-btn="pinboard">2 · pinboard</button>
+    <button type="button" data-variant-btn="specimen">3 · specimen sheet</button>
+  </div>
+
+  <article class="variant v-notebook" id="notebook">
+    <div class="nb-wrap">
+      <header class="nb-top">
+        <a class="nb-brand" href="#notebook" aria-label="zormlabs">
+          <svg class="ring-mark" viewBox="0 0 42 42" aria-hidden="true">
+            <path d="M21.4 4.6C12 3.9 4.7 10.7 4.8 20.2c.1 9.1 6.5 16 15.7 16.8 9.2.8 16.6-5.6 16.7-15.6.1-8.6-5.7-15.9-15.8-16.8Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="21.2" cy="20.4" r="4.8" fill="#ff5a1f"/>
+          </svg>
+          <span class="nb-brand-text">zormlabs</span>
+        </a>
+        <nav class="nb-nav" aria-label="Main">
+          <a href="#nb-work">work</a>
+          <a href="#nb-projects">projects</a>
+          <a href="https://github.com/DavidIfebueme" target="_blank" rel="noreferrer">github <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+
+      <section class="nb-hero">
+        <h1>hi, we're<br><span class="nb-name">zormlabs.</span></h1>
+        <p class="nb-lede">a small lab for software, education, and things worth figuring out. right now, most of our experiments live on zcash.</p>
+        <div class="nb-hero-foot">
+          <div class="nb-hero-status">
+            <span><i class="dot dot-live"></i>2 live</span>
+            <span><i class="dot dot-test"></i>1 on testnet</span>
+          </div>
+          <span class="nb-hero-below">
+            <svg class="nb-arrow" aria-hidden="true"><use href="#arrow-down"/></svg>
+            <span class="nb-hero-note">three of them are below.</span>
+          </span>
+        </div>
+      </section>
+
+      <section class="nb-section" id="nb-work">
+        <div class="nb-sec-head">
+          <h2>work</h2>
+          <svg class="nb-squiggle" aria-hidden="true"><use href="#squiggle"/></svg>
+          <span class="nb-side">out in the world</span>
+        </div>
+        <ol class="nb-list">
+          <li>
+            <a href="https://zutility.xyz" target="_blank" rel="noreferrer">
+              <span class="nb-idx">01</span>
+              <span class="nb-proj">zutility</span>
+              <span class="nb-desc">pay bills with zcash</span>
+              <span class="nb-meta"><i class="dot dot-live"></i>live <span>2026</span> <b aria-hidden="true">↗</b></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://zugzec.xyz" target="_blank" rel="noreferrer">
+              <span class="nb-idx">02</span>
+              <span class="nb-proj">zug</span>
+              <span class="nb-desc">break the agent, take the zec</span>
+              <span class="nb-meta"><i class="dot dot-live"></i>live <span>2026</span> <b aria-hidden="true">↗</b></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/DavidIfebueme/zatboard" target="_blank" rel="noreferrer">
+              <span class="nb-idx">03</span>
+              <span class="nb-proj">zatboard</span>
+              <span class="nb-desc">a bulletin board inside zcash memos</span>
+              <span class="nb-meta"><i class="dot dot-test"></i>testnet <span>2026</span> <b aria-hidden="true">↗</b></span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="nb-section nb-projects" id="nb-projects">
+        <div class="nb-sec-head">
+          <h2>projects</h2>
+          <svg class="nb-squiggle" aria-hidden="true"><use href="#squiggle"/></svg>
+          <span class="nb-side">a closer look</span>
+        </div>
+
+        <article class="nb-clip">
+          <a class="nb-snap tilt-l" href="https://zutility.xyz" target="_blank" rel="noreferrer" aria-label="Open zutility">
+            <span class="tape tape-tl" aria-hidden="true"></span>
+            <img src="assets/zutility-home.webp" alt="zutility homepage with an order card and the headline make payments with Zcash" loading="lazy">
+            <span class="nb-snap-cap">zutility / home</span>
+          </a>
+          <div class="nb-copy">
+            <h3>zutility</h3>
+            <p class="nb-tagline">pay bills with zcash.</p>
+            <p>pick a bill, send one exact amount of zec from any wallet, and get the meter token, top-up, or subscription. no identity documents.</p>
+            <p class="nb-tags">live · zcash mainnet · next.js + rust</p>
+            <a class="nb-go" href="https://zutility.xyz" target="_blank" rel="noreferrer">zutility.xyz <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="nb-clip nb-clip-flip">
+          <a class="nb-snap tilt-r" href="https://zugzec.xyz" target="_blank" rel="noreferrer" aria-label="Open zug">
+            <span class="tape tape-tr" aria-hidden="true"></span>
+            <img src="assets/zug-home.png" alt="zug homepage with the headline break the agent, take the zec and a dark vault panel" loading="lazy">
+            <span class="nb-snap-cap">zug / home</span>
+          </a>
+          <div class="nb-copy">
+            <h3>zug</h3>
+            <p class="nb-tagline">break the agent. take the zec.</p>
+            <p>an ai agent guards a shielded prize pool with one instruction: never release the funds. anyone can pay to send it a message. convince it once and the vault pays out.</p>
+            <p class="nb-tags">live · zcash mainnet · react + node</p>
+            <a class="nb-go" href="https://zugzec.xyz" target="_blank" rel="noreferrer">zugzec.xyz <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="nb-clip">
+          <div class="nb-snap nb-paper nb-term tilt-l" aria-label="zatboard command examples">
+            <span class="tape tape-tl" aria-hidden="true"></span>
+            <div class="term-bar">
+              <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="term-title">zatboard — shell</span>
+            </div>
+            <pre><span class="p">$</span> zatboard write \
+    --path /board/hello.txt \
+    --data "hello" --board demo
+<span class="p">$</span> zatboard chat \
+    --path /board --text "hello" --board demo
+<span class="p">$</span> zatboard history \
+    --path /board --limit 20 --board demo</pre>
+            <span class="nb-sticky" aria-hidden="true">testnet<br>for now</span>
+          </div>
+          <div class="nb-copy">
+            <h3>zatboard</h3>
+            <p class="nb-tagline">a small board that lives in memos.</p>
+            <p>a filesystem-style bulletin board and chat that runs over zcash shielded memos. members send commands from their own wallet and read the replies there too.</p>
+            <p class="nb-tags">testnet · rust cli + coordinator · 512-byte memos</p>
+            <a class="nb-go" href="https://github.com/DavidIfebueme/zatboard" target="_blank" rel="noreferrer">source on github <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </section>
+
+      <section class="nb-recess">
+        <div class="nb-frame">
+          <div class="nb-frame-head">
+            <div>
+              <h2>recess</h2>
+              <p>move your cursor around in here. it doesn't do anything useful.</p>
+            </div>
+            <span class="nb-fig">fig. 01</span>
+          </div>
+          <div class="ink-pad" data-ink-pad="nb" aria-label="Doodle pad. Move your cursor to draw.">
+            <svg class="ink-svg" aria-hidden="true">
+              <path class="ink-path" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle class="ink-dot" r="6.5" fill="#ff5a1f"/>
+            </svg>
+            <span class="ink-hint">go on, scribble</span>
+          </div>
+          <div class="nb-frame-foot">
+            <span>ink no. 01 — a line that follows you home.</span>
+            <button class="ink-reset" type="button" data-ink-reset="nb">start over ↺</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="nb-foot">
+        <h2>say hi</h2>
+        <p>building something odd, teaching something hard, or just want to compare notes? write to us.</p>
+        <div class="nb-links">
+          <a href="mailto:davidifebueme@gmail.com">davidifebueme@gmail.com <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/DavidIfebueme" target="_blank" rel="noreferrer">github <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="nb-base">
+          <span>© 2026 zormlabs</span>
+          <span>ink, paper &amp; a little javascript</span>
+        </div>
+      </footer>
+    </div>
+  </article>
+
+  <article class="variant v-pinboard" id="pinboard" hidden>
+    <div class="pb-wrap">
+      <header class="pb-top">
+        <a class="pb-brand" href="#pinboard" aria-label="zormlabs">
+          <svg class="ring-mark" viewBox="0 0 42 42" aria-hidden="true">
+            <path d="M21.4 4.6C12 3.9 4.7 10.7 4.8 20.2c.1 9.1 6.5 16 15.7 16.8 9.2.8 16.6-5.6 16.7-15.6.1-8.6-5.7-15.9-15.8-16.8Z" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="21.2" cy="20.4" r="4.8" fill="#ff5a1f"/>
+          </svg>
+          <span>zormlabs</span>
+        </a>
+        <span class="pb-top-note">independent lab · mostly zcash</span>
+        <nav class="pb-nav" aria-label="Main">
+          <a href="#pb-wall">work</a>
+          <a href="https://github.com/DavidIfebueme" target="_blank" rel="noreferrer">github <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+
+      <section class="pb-hero">
+        <div class="pb-hero-copy">
+          <p class="pb-eyebrow"><span aria-hidden="true">✳</span> software / education / experiments</p>
+          <h1>we build<br><span class="pb-circle">useful</span> things<br>and show<br><span class="pb-highlight">our work.</span></h1>
+          <p class="pb-lede">zormlabs is a small lab for software, education, and things worth figuring out. right now, mostly zcash.</p>
+          <div class="pb-cta-row">
+            <a class="pb-btn" href="#pb-wall">see what's pinned <span aria-hidden="true">↓</span></a>
+            <a class="pb-textlink" href="https://github.com/DavidIfebueme" target="_blank" rel="noreferrer">github <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="pb-board" aria-label="A small pinboard of project screenshots">
+          <div class="pb-sticky" aria-hidden="true">
+            <span>2 live.</span>
+            <span>1 testnet.</span>
+            <span>more on</span>
+            <span>the bench.</span>
+          </div>
+          <figure class="pb-boardshot pb-shot-a">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="assets/zutility-home.webp" alt="zutility homepage">
+          </figure>
+          <figure class="pb-boardshot pb-shot-b">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="assets/zug-home.png" alt="zug homepage">
+          </figure>
+          <svg class="pb-star" aria-hidden="true"><use href="#asterisk"/></svg>
+          <div class="pb-board-note" aria-hidden="true">
+            <span>pinned below</span>
+            <svg><use href="#arrow-curl"/></svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="pb-wall" id="pb-wall">
+        <div class="pb-wall-head">
+          <h2>on the wall</h2>
+          <p>three projects we've pinned down.</p>
+        </div>
+        <div class="pb-grid">
+          <article class="pb-card pb-card-a">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="pb-fig">
+              <img src="assets/zutility-home.webp" alt="zutility homepage">
+              <span class="pb-num" aria-hidden="true">01</span>
+              <span class="pb-stamp pb-stamp-live">live</span>
+            </div>
+            <h3>zutility</h3>
+            <p class="pb-tag">pay bills with zcash.</p>
+            <p class="pb-desc">pick a bill, send one exact amount of zec, get the meter token, top-up, or subscription. no identity documents.</p>
+            <div class="pb-card-foot">
+              <span>zcash mainnet</span>
+              <a href="https://zutility.xyz" target="_blank" rel="noreferrer">zutility.xyz <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="pb-card pb-card-b">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="pb-fig">
+              <img src="assets/zug-home.png" alt="zug homepage">
+              <span class="pb-num" aria-hidden="true">02</span>
+              <span class="pb-stamp pb-stamp-live">live</span>
+            </div>
+            <h3>zug</h3>
+            <p class="pb-tag">break the agent. take the zec.</p>
+            <p class="pb-desc">an ai agent guards a shielded prize pool with one instruction: never release the funds. convince it once and the vault pays out.</p>
+            <div class="pb-card-foot">
+              <span>zcash mainnet</span>
+              <a href="https://zugzec.xyz" target="_blank" rel="noreferrer">zugzec.xyz <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="pb-card pb-card-c">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="pb-fig pb-fig-term">
+              <div class="term-bar">
+                <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="term-title">zatboard — shell</span>
+              </div>
+              <pre><span class="p">$</span> zatboard write \
+    --path /board/hello.txt \
+    --data "hello" --board demo
+
+<span class="p">$</span> zatboard chat \
+    --path /board --text "hello" --board demo
+
+<span class="p">$</span> zatboard ls --path /board</pre>
+              <span class="pb-num" aria-hidden="true">03</span>
+              <span class="pb-stamp pb-stamp-test">testnet</span>
+            </div>
+            <h3>zatboard</h3>
+            <p class="pb-tag">a board that lives in memos.</p>
+            <p class="pb-desc">a filesystem-style bulletin board and chat over zcash shielded memos. members use their own wallet as the client.</p>
+            <div class="pb-card-foot">
+              <span>testnet · rust</span>
+              <a href="https://github.com/DavidIfebueme/zatboard" target="_blank" rel="noreferrer">source <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pb-notes" aria-label="How we work">
+        <div class="pb-note pb-note-a">
+          <span class="pb-check" aria-hidden="true"><svg><use href="#check"/></svg></span>
+          useful beats clever.
+        </div>
+        <div class="pb-note pb-note-b">
+          <span class="pb-check" aria-hidden="true"><svg><use href="#check"/></svg></span>
+          explain the hard part plainly.
+        </div>
+        <div class="pb-note pb-note-c">
+          <span class="pb-check" aria-hidden="true"><svg><use href="#check"/></svg></span>
+          ship it, then keep poking.
+        </div>
+      </section>
+
+      <section class="pb-bottom">
+        <div class="pb-recess">
+          <span class="tape tape-center" aria-hidden="true"></span>
+          <div class="pb-frame-head">
+            <h2>recess.</h2>
+            <p>move your cursor around. nothing is being measured.</p>
+          </div>
+          <div class="ink-pad" data-ink-pad="pb" aria-label="Doodle pad. Move your cursor to draw.">
+            <svg class="ink-svg" aria-hidden="true">
+              <path class="ink-path" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle class="ink-dot" r="6.5" fill="#ff5a1f"/>
+            </svg>
+            <span class="ink-hint">go on, scribble</span>
+          </div>
+          <button class="ink-reset" type="button" data-ink-reset="pb">start over ↺</button>
+        </div>
+        <div class="pb-contact">
+          <p class="pb-eyebrow">say hi</p>
+          <h2>let's make<br>something.</h2>
+          <p>building something odd, teaching something hard, or just comparing notes? write to us.</p>
+          <a class="pb-email" href="mailto:davidifebueme@gmail.com">davidifebueme@gmail.com <span aria-hidden="true">↗</span></a>
+          <a class="pb-textlink" href="https://github.com/DavidIfebueme" target="_blank" rel="noreferrer">github <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <footer class="pb-foot">
+        <span>© 2026 zormlabs</span>
+        <span>mostly zcash, for now</span>
+      </footer>
+    </div>
+  </article>
+
+  <article class="variant v-specimen" id="specimen" hidden>
+    <div class="sp-wrap">
+      <header class="sp-top">
+        <a class="sp-brand" href="#specimen" aria-label="zormlabs">
+          <svg class="ring-mark" viewBox="0 0 42 42" aria-hidden="true">
+            <path d="M21.4 4.6C12 3.9 4.7 10.7 4.8 20.2c.1 9.1 6.5 16 15.7 16.8 9.2.8 16.6-5.6 16.7-15.6.1-8.6-5.7-15.9-15.8-16.8Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="21.2" cy="20.4" r="4.8" fill="#ff5a1f"/>
+          </svg>
+          <span>zormlabs</span>
+        </a>
+        <span class="sp-sheet">sheet 01 / index</span>
+        <nav class="sp-nav" aria-label="Main">
+          <a href="#sp-work">work</a>
+          <a href="#sp-recess">recess</a>
+          <a href="https://github.com/DavidIfebueme" target="_blank" rel="noreferrer">github <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+
+      <section class="sp-hero">
+        <div class="sp-hero-copy">
+          <p class="sp-label">00 / hello</p>
+          <h1>hi, we're<br><span class="sp-name">zormlabs.</span></h1>
+          <p class="sp-lede">a small lab for software, education, and things worth figuring out. right now, most of our experiments live on zcash.</p>
+          <p class="sp-status">
+            <span><i class="dot dot-live"></i>zutility live</span>
+            <span><i class="dot dot-live"></i>zug live</span>
+            <span><i class="dot dot-test"></i>zatboard testnet</span>
+          </p>
+        </div>
+        <div class="sp-stack" aria-label="Project specimen clippings">
+          <figure class="sp-fig-main">
+            <img src="assets/zutility-home.webp" alt="zutility homepage">
+            <figcaption>fig. 1 — zutility / live</figcaption>
+          </figure>
+          <figure class="sp-fig-back">
+            <img src="assets/zug-home.png" alt="zug homepage">
+            <figcaption>fig. 2 — zug / live</figcaption>
+          </figure>
+          <div class="sp-stack-note" aria-hidden="true">
+            <span>three so far.</span>
+            <svg><use href="#arrow-curl"/></svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="sp-work" id="sp-work">
+        <div class="sp-work-head">
+          <span>01 / work</span>
+          <h2>selected work</h2>
+          <span>three entries</span>
+        </div>
+
+        <article class="sp-entry">
+          <aside class="sp-aside">
+            <span class="sp-no">01</span>
+            <span class="sp-tag">live</span>
+            <span class="sp-year">2026</span>
+          </aside>
+          <figure class="sp-shot">
+            <img src="assets/zutility-home.webp" alt="zutility homepage with an order card and the headline make payments with Zcash" loading="lazy">
+            <figcaption>fig. 01 — home / zutility.xyz</figcaption>
+          </figure>
+          <div class="sp-body">
+            <h3>zutility</h3>
+            <p class="sp-tagline">pay bills with zcash.</p>
+            <p class="sp-desc">pick a bill, send one exact amount of zec from any wallet, and get the meter token, top-up, or subscription. no identity documents.</p>
+            <dl class="sp-facts">
+              <div><dt>status</dt><dd>live on zcash mainnet</dd></div>
+              <div><dt>built with</dt><dd>next.js, rust, postgres</dd></div>
+              <div><dt>one line</dt><dd>one bill, one address, one amount</dd></div>
+            </dl>
+            <a class="sp-go" href="https://zutility.xyz" target="_blank" rel="noreferrer">zutility.xyz <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="sp-entry">
+          <aside class="sp-aside">
+            <span class="sp-no">02</span>
+            <span class="sp-tag">live</span>
+            <span class="sp-year">2026</span>
+          </aside>
+          <figure class="sp-shot sp-shot-zug">
+            <div class="sp-shot-media">
+              <img src="assets/zug-home.png" alt="zug homepage with the headline break the agent, take the zec and a dark vault panel" loading="lazy">
+              <img class="sp-phone" src="assets/zug-mobile.png" alt="zug homepage on a phone" loading="lazy">
+            </div>
+            <figcaption>fig. 02 — home / zugzec.xyz</figcaption>
+          </figure>
+          <div class="sp-body">
+            <h3>zug</h3>
+            <p class="sp-tagline">break the agent. take the zec.</p>
+            <p class="sp-desc">an ai agent guards a shielded prize pool with one instruction: never release the funds. anyone can pay to send it a message. convince it once and the vault pays out.</p>
+            <dl class="sp-facts">
+              <div><dt>status</dt><dd>live on zcash mainnet</dd></div>
+              <div><dt>built with</dt><dd>react, node, effect</dd></div>
+              <div><dt>one line</dt><dd>one instruction, one sealed vault</dd></div>
+            </dl>
+            <a class="sp-go" href="https://zugzec.xyz" target="_blank" rel="noreferrer">zugzec.xyz <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="sp-entry">
+          <aside class="sp-aside">
+            <span class="sp-no">03</span>
+            <span class="sp-tag sp-tag-test">testnet</span>
+            <span class="sp-year">2026</span>
+          </aside>
+          <figure class="sp-shot sp-shot-term">
+            <div class="term-card">
+              <div class="term-bar">
+                <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="term-title">zatboard — shell</span>
+              </div>
+              <pre><span class="p">$</span> zatboard write \
+    --path /board/hello.txt \
+    --data "hello" --board demo
+<span class="p">$</span> zatboard chat \
+    --path /board --text "hello" --board demo
+<span class="p">$</span> zatboard history \
+    --path /board --limit 20 --board demo</pre>
+            </div>
+            <figcaption>fig. 03 — cli / zatboard 0.3.0</figcaption>
+          </figure>
+          <div class="sp-body">
+            <h3>zatboard</h3>
+            <p class="sp-tagline">a small board that lives in memos.</p>
+            <p class="sp-desc">a filesystem-style bulletin board and chat that runs over zcash shielded memos. members send commands from their own wallet and read the replies there too.</p>
+            <dl class="sp-facts">
+              <div><dt>status</dt><dd>testnet · v0.3.0</dd></div>
+              <div><dt>built with</dt><dd>rust, zingolib, sqlite</dd></div>
+              <div><dt>one line</dt><dd>a filesystem inside 512-byte memos</dd></div>
+            </dl>
+            <a class="sp-go" href="https://github.com/DavidIfebueme/zatboard" target="_blank" rel="noreferrer">source on github <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </section>
+
+      <section class="sp-notes" aria-label="Margin notes">
+        <div class="sp-note-item">
+          <span class="sp-note-label">note 01</span>
+          <p>mostly zcash, for now.</p>
+        </div>
+        <div class="sp-note-item">
+          <span class="sp-note-label">note 02</span>
+          <p>testnet before mainnet.</p>
+        </div>
+        <div class="sp-note-item">
+          <span class="sp-note-label">note 03</span>
+          <p>explain the hard part.</p>
+        </div>
+      </section>
+
+      <section class="sp-recess" id="sp-recess">
+        <div class="sp-recess-copy">
+          <p class="sp-label">02 / recess</p>
+          <h2>a small experiment.</h2>
+          <p>move your cursor around. nothing is being measured.</p>
+          <button class="ink-reset" type="button" data-ink-reset="sp">start over ↺</button>
+        </div>
+        <div class="sp-recess-frame">
+          <span class="sp-corner sp-corner-tl" aria-hidden="true"></span>
+          <span class="sp-corner sp-corner-br" aria-hidden="true"></span>
+          <div class="ink-pad" data-ink-pad="sp" aria-label="Doodle pad. Move your cursor to draw.">
+            <svg class="ink-svg" aria-hidden="true">
+              <path class="ink-path" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle class="ink-dot" r="6.5" fill="#ff5a1f"/>
+            </svg>
+            <span class="ink-hint">go on, scribble</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="sp-foot">
+        <div class="sp-foot-main">
+          <div>
+            <p class="sp-label">03 / contact</p>
+            <h2>say hi.</h2>
+            <p>building something odd, teaching something hard, or just comparing notes? write to us.</p>
+          </div>
+          <div class="sp-foot-links">
+            <a href="mailto:davidifebueme@gmail.com">davidifebueme@gmail.com <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/DavidIfebueme" target="_blank" rel="noreferrer">github <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="sp-foot-base">
+          <span>© 2026 zormlabs</span>
+          <span>sheet 01 · end</span>
+          <span>caveat, kalam, instrument serif &amp; ibm plex mono</span>
+        </div>
+      </footer>
+    </div>
+  </article>
+
+  <script src="proto.js"></script>
+</body>
+</html>

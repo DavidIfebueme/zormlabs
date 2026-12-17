@@ -179,7 +179,7 @@ export function InkPad() {
   }, []);
 
   return (
-    <section className="nb-recess" aria-label="Recess doodle">
+    <section className="nb-recess" aria-label="Recess doodle" data-reveal="0">
       <div className="nb-frame">
         <div className="nb-frame-head">
           <div>

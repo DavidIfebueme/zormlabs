@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ScrollFadeText } from "@/components/ScrollFadeText";
 import { formatPostDate, getAllPosts, getPost } from "@/lib/posts";
 import { OG_IMAGE, SITE_NAME } from "@/lib/site";
 
@@ -67,13 +68,13 @@ export default async function BlogPostPage({ params }: PostPageProps) {
           <span>{post.readingMinutes} min read</span>
         </p>
         <h1>{post.title}</h1>
-        <p className="nb-lede">{post.description}</p>
+        <ScrollFadeText className="nb-lede" text={post.description} />
         {post.tags.length > 0 ? <p className="post-tags">{post.tags.join(" · ")}</p> : null}
       </header>
 
       <div className="post-body prose" dangerouslySetInnerHTML={{ __html: post.html }} />
 
-      <footer className="post-foot">
+      <footer className="post-foot" data-reveal="0">
         <nav className="post-nav" aria-label="More posts">
           {newer ? (
             <Link href={`/blog/${newer.slug}`} className="post-nav-link">

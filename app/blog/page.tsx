@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Squiggle } from "@/components/Doodles";
+import { ScrollFadeText } from "@/components/ScrollFadeText";
 import { formatPostDate, getAllPosts } from "@/lib/posts";
 import { OG_IMAGE, SITE_DESCRIPTION, SITE_NAME } from "@/lib/site";
 
@@ -38,13 +39,14 @@ export default function BlogPage() {
           <br />
           <span className="nb-name">the bench.</span>
         </h1>
-        <p className="nb-lede">
-          short write-ups on what we&apos;re building, what broke, and what we figured out.
-        </p>
+        <ScrollFadeText
+          className="nb-lede"
+          text="short write-ups on what we're building, what broke, and what we figured out."
+        />
       </header>
 
       <section aria-label="All posts">
-        <div className="nb-sec-head">
+        <div className="nb-sec-head" data-reveal="0">
           <h2>all posts</h2>
           <Squiggle className="nb-squiggle" />
           <span className="nb-side">
@@ -53,8 +55,8 @@ export default function BlogPage() {
         </div>
         {posts.length > 0 ? (
           <ol className="blog-list">
-            {posts.map((post) => (
-              <li key={post.slug}>
+            {posts.map((post, index) => (
+              <li key={post.slug} data-reveal={String(index)}>
                 <Link href={`/blog/${post.slug}`} className="blog-row">
                   <span className="blog-row-top">
                     <span className="nb-idx">{formatPostDate(post.date)}</span>

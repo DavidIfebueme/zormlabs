@@ -1,6 +1,6 @@
 # zormlabs
 
-source for [zormlabs.xyz](https://zormlabs.xyz), a small lab for software, education, and things worth figuring out.
+source for [zormlabs.xyz](https://zormlabs.xyz). software, education, and experiments. right now, most of our work lives on zcash.
 
 ## stack
 
@@ -55,6 +55,10 @@ post body in markdown.
 ## theme
 
 light and dark tokens live at the top of `app/globals.css`. `lib/theme.ts` holds the inline script that sets `data-theme` before first paint from `localStorage` or the system preference. `components/ThemeToggle.tsx` saves the choice, updates `theme-color`, and uses the View Transitions API for a circular reveal from the toggle button. browsers without View Transitions get a css color fade. `prefers-reduced-motion` skips both.
+
+## motion
+
+`components/ScrollEffects.tsx` reveals blocks and blog post sections as they enter the viewport. `components/ScrollFadeText.tsx` brightens paragraphs word by word as they scroll into view. both skip motion under `prefers-reduced-motion`, and content stays visible without javascript. the mobile header menu lives in `components/SiteNav.tsx` and opens a panel with work, projects, blog, github and email.
 
 ## design
 

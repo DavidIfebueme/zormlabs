@@ -3,7 +3,7 @@ import { CONTACT_EMAIL, GITHUB_URL } from "@/lib/site";
 
 export function SiteFooter() {
   return (
-    <footer className="nb-foot">
+    <footer className="nb-foot" data-reveal="0">
       <div className="nb-wrap">
         <h2>say hi</h2>
         <p>

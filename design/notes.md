@@ -39,14 +39,14 @@ the tradeoff is that quiet pages depend on good typography, spacing and crisp cl
 - **mark.** a wobbly hand-drawn ring with an orange dot inside. it reads as a lens or a petri dish and repeats as the favicon.
 - **palette.** white, ink `#171717`, orange `#ff5a1f`, soft yellow `#ffe57a` for highlights and sticky notes.
 - **type.** caveat for the logotype and big handwritten lines, kalam for handwriting body copy, ibm plex mono for small factual labels. the specimen sheet adds instrument serif for body copy.
-- **voice.** plain and curious. "hi, we're zormlabs. a small lab for software, education, and things worth figuring out. right now, most of our experiments live on zcash."
+- **voice.** plain and curious. "hi, we're zormlabs. software, education, and experiments. right now, most of our work lives on zcash."
 - **recess.** a hand-drawn frame at the bottom with a spiral that turns into a cursor trail. it is the one playful thing on the page, and it comes straight from the "some css animation" box in your sketch.
 
 ## assets and facts
 
 - zutility: `zutility-home.webp` from `assets/readme/home-hero.webp` in the zutility repo. live at https://zutility.xyz.
 - zug: `zug-home.png` and `zug-mobile.png` from `assets/screenshots/` in the zug repo. live at https://zugzec.xyz.
-- zatboard: no raster assets in the repo, so the prototype uses the real `zatboard write`, `chat` and `history` commands from its readme. the repo is https://github.com/DavidIfebueme/zatboard and the readme says testnet.
+- zatboard: no raster assets in the repo, so the prototype uses the real `zatboard write`, `chat` and `history` commands from its readme. the repo is https://github.com/DavidIfebueme/zatboard.
 - project years are all 2026, based on the repos' commit dates.
 - copy was checked against the project readmes and live homepages.
 

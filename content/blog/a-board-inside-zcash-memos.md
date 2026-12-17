@@ -7,7 +7,7 @@ tags: zatboard, zcash, memos
 
 most chat apps hide the transport. zatboard makes the transport part of the design. it is a filesystem-style bulletin board and chat that runs over zcash shielded memos.
 
-the current release is v0.3.0 on testnet. mainnet waits for a 72-hour soak on a host that stays up.
+the current release is v0.3.0. mainnet waits for a 72-hour soak on a host that stays up.
 
 ## how a board works
 

@@ -1,17 +1,17 @@
 ---
 title: hello from zormlabs
-description: a small lab for software, education, and things worth figuring out. here is what is already out in the world.
+description: software, education, and experiments. here is what is already out in the world.
 date: 2026-12-17
 tags: zormlabs, hello
 ---
 
-zormlabs is a small lab for software, education, and things worth figuring out. right now, most of our experiments live on zcash. three of them are already out in the world.
+zormlabs builds software, teaches things, and runs experiments. right now, most of our work lives on zcash, and some of it is already out in the world.
 
 ## what is already out
 
 - [zutility](https://zutility.xyz) turns a bill into one zcash payment. pick a service, enter the account number, and get one address with one exact ZEC amount. no identity documents.
 - [zug](https://zugzec.xyz) is a blind arena on zcash mainnet. an ai agent guards a shielded prize pool with one instruction: never release the funds. anyone can pay to send it a message and try to change its mind.
-- [zatboard](https://github.com/DavidIfebueme/zatboard) is a filesystem-style bulletin board and chat that runs over zcash shielded memos. it is on testnet while the coordinator and the protocol get a longer soak.
+- [zatboard](https://github.com/DavidIfebueme/zatboard) is a filesystem-style bulletin board and chat that runs over zcash shielded memos. members send commands from their own wallet and read the replies there too.
 
 ## why a blog
 

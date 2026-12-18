@@ -1,6 +1,6 @@
 # zormlabs
 
-source for [zormlabs.xyz](https://zormlabs.xyz). software, education, and experiments. right now, most of our work lives on zcash.
+source for [zormlabs.xyz](https://zormlabs.xyz). zero knowledge software, education, and experiments.
 
 ## stack
 

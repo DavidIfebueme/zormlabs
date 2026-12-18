@@ -53,7 +53,7 @@ export default function HomePage() {
         </h1>
         <ScrollFadeText
           className="nb-lede"
-          text="software, education, and experiments. right now, most of our work lives on zcash."
+          text="zero knowledge software, education, and experiments."
         />
         <div className="nb-hero-foot">
           <span className="nb-hero-below">

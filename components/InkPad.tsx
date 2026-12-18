@@ -44,6 +44,7 @@ export function InkPad() {
     let height = 0;
     let frame = 0;
     let resizeFrame = 0;
+    let activePointer: number | null = null;
 
     function paint() {
       frame = 0;
@@ -97,22 +98,31 @@ export function InkPad() {
       else queuePaint();
     }
 
-    function addPoint(event: PointerEvent) {
+    function addSample(clientX: number, clientY: number, rect: DOMRect) {
       if (!width || !height) return;
-      const rect = pad.getBoundingClientRect();
-      const x = event.clientX - rect.left;
-      const y = event.clientY - rect.top;
-      if (x < 0 || y < 0 || x > width || y > height) return;
+      const x = Math.min(width, Math.max(0, clientX - rect.left));
+      const y = Math.min(height, Math.max(0, clientY - rect.top));
       if (!used) {
         used = true;
         points = [];
         pad.classList.add("used");
       }
       const last = points[points.length - 1];
-      if (last && Math.hypot(last[0] - x, last[1] - y) < 2.5) return;
+      if (last && Math.hypot(last[0] - x, last[1] - y) < 1.5) return;
       points.push([x, y]);
-      if (points.length > 260) points.shift();
+      if (points.length > 360) points.shift();
       queuePaint();
+    }
+
+    function addFromEvent(event: PointerEvent) {
+      if (!width || !height) return;
+      const rect = pad.getBoundingClientRect();
+      const coalesced =
+        typeof event.getCoalescedEvents === "function" ? event.getCoalescedEvents() : [];
+      for (const sample of coalesced) {
+        addSample(sample.clientX, sample.clientY, rect);
+      }
+      addSample(event.clientX, event.clientY, rect);
     }
 
     function onEnter(event: PointerEvent) {
@@ -124,22 +134,36 @@ export function InkPad() {
       }
     }
 
-    function onMove(event: PointerEvent) {
-      if (event.pointerType === "mouse" || event.buttons > 0 || event.pressure > 0) {
-        addPoint(event);
+    function onDown(event: PointerEvent) {
+      if (event.pointerType === "mouse") {
+        addFromEvent(event);
+        return;
       }
+      event.preventDefault();
+      activePointer = event.pointerId;
+      if (!pad.hasPointerCapture(event.pointerId)) {
+        pad.setPointerCapture(event.pointerId);
+      }
+      addFromEvent(event);
     }
 
-    function onDown(event: PointerEvent) {
-      if (event.pointerType !== "mouse" && !used) {
-        used = true;
-        points = [];
-        pad.classList.add("used");
+    function onMove(event: PointerEvent) {
+      if (event.pointerType === "mouse") {
+        addFromEvent(event);
+        return;
       }
-      addPoint(event);
+      if (event.pointerId !== activePointer) return;
+      event.preventDefault();
+      addFromEvent(event);
+    }
+
+    function onPointerEnd(event: PointerEvent) {
+      if (event.pointerId !== activePointer) return;
+      activePointer = null;
     }
 
     function reset() {
+      activePointer = null;
       used = false;
       pad.classList.remove("used");
       if (measure()) seed();
@@ -148,6 +172,9 @@ export function InkPad() {
     pad.addEventListener("pointerenter", onEnter);
     pad.addEventListener("pointermove", onMove);
     pad.addEventListener("pointerdown", onDown);
+    pad.addEventListener("pointerup", onPointerEnd);
+    pad.addEventListener("pointercancel", onPointerEnd);
+    pad.addEventListener("lostpointercapture", onPointerEnd);
     actionsRef.current = { reset };
 
     const observer = new ResizeObserver(() => {
@@ -174,6 +201,9 @@ export function InkPad() {
       pad.removeEventListener("pointerenter", onEnter);
       pad.removeEventListener("pointermove", onMove);
       pad.removeEventListener("pointerdown", onDown);
+      pad.removeEventListener("pointerup", onPointerEnd);
+      pad.removeEventListener("pointercancel", onPointerEnd);
+      pad.removeEventListener("lostpointercapture", onPointerEnd);
       actionsRef.current = null;
     };
   }, []);
@@ -184,7 +214,7 @@ export function InkPad() {
         <div className="nb-frame-head">
           <div>
             <h2>recess</h2>
-            <p>move your cursor around in here. it doesn&apos;t do anything useful.</p>
+            <p>drag a finger or move your cursor in here. it doesn&apos;t do anything useful.</p>
           </div>
           <span className="nb-fig">fig. 01</span>
         </div>
@@ -192,7 +222,7 @@ export function InkPad() {
           ref={padRef}
           className="ink-pad"
           role="img"
-          aria-label="Doodle pad. Move your cursor or drag to draw a line."
+          aria-label="Doodle pad. Drag a finger or move your cursor to scribble."
         >
           <svg ref={svgRef} className="ink-svg" aria-hidden="true">
             <path

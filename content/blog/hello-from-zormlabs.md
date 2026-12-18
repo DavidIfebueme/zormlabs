@@ -1,11 +1,11 @@
 ---
 title: hello from zormlabs
-description: software, education, and experiments. here is what is already out in the world.
+description: zero knowledge software, education, and experiments. here is what is already out in the world.
 date: 2026-12-17
 tags: zormlabs, hello
 ---
 
-zormlabs builds software, teaches things, and runs experiments. right now, most of our work lives on zcash, and some of it is already out in the world.
+zormlabs builds zero knowledge software, teaches things, and runs experiments. some of our work is already out in the world.
 
 ## what is already out
 

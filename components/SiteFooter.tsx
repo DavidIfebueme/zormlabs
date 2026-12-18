@@ -24,7 +24,7 @@ export function SiteFooter() {
         </div>
         <div className="nb-base">
           <span>© 2026 zormlabs</span>
-          <span>ink, paper &amp; a little javascript</span>
+          <span>ink, paper &amp; a lot of zk</span>
         </div>
       </div>
     </footer>

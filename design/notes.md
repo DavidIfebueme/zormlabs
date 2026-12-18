@@ -39,7 +39,7 @@ the tradeoff is that quiet pages depend on good typography, spacing and crisp cl
 - **mark.** a wobbly hand-drawn ring with an orange dot inside. it reads as a lens or a petri dish and repeats as the favicon.
 - **palette.** white, ink `#171717`, orange `#ff5a1f`, soft yellow `#ffe57a` for highlights and sticky notes.
 - **type.** caveat for the logotype and big handwritten lines, kalam for handwriting body copy, ibm plex mono for small factual labels. the specimen sheet adds instrument serif for body copy.
-- **voice.** plain and curious. "hi, we're zormlabs. software, education, and experiments. right now, most of our work lives on zcash."
+- **voice.** plain and curious. "hi, we're zormlabs. zero knowledge software, education, and experiments."
 - **recess.** a hand-drawn frame at the bottom with a spiral that turns into a cursor trail. it is the one playful thing on the page, and it comes straight from the "some css animation" box in your sketch.
 
 ## assets and facts

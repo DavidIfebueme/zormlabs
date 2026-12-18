@@ -2,13 +2,22 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { ArrowDownSmall, ArrowUpRight } from "@/components/Doodles";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { CONTACT_EMAIL, GITHUB_URL } from "@/lib/site";
 
-const navLinks = [
-  { href: "/#work", label: "work", number: "01", arrow: "↓", extra: true },
-  { href: "/#projects", label: "projects", number: "02", arrow: "↓", extra: true },
-  { href: "/blog", label: "blog", number: "03", arrow: "↗", extra: false },
+type NavLink = {
+  href: string;
+  label: string;
+  number: string;
+  arrow: "down" | "up-right";
+  extra: boolean;
+};
+
+const navLinks: NavLink[] = [
+  { href: "/#work", label: "work", number: "01", arrow: "down", extra: true },
+  { href: "/#projects", label: "projects", number: "02", arrow: "down", extra: true },
+  { href: "/blog", label: "blog", number: "03", arrow: "up-right", extra: false },
 ];
 
 export function SiteNav() {
@@ -65,7 +74,7 @@ export function SiteNav() {
           </Link>
         ))}
         <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="nb-nav-link nb-nav-github">
-          github <span aria-hidden="true">↗</span>
+          github <ArrowUpRight />
         </a>
         <ThemeToggle />
         <button
@@ -92,7 +101,7 @@ export function SiteNav() {
               <span className="nb-menu-no">{link.number}</span>
               <span>{link.label}</span>
               <span className="nb-menu-arrow" aria-hidden="true">
-                {link.arrow}
+                {link.arrow === "down" ? <ArrowDownSmall /> : <ArrowUpRight />}
               </span>
             </Link>
           ))}
@@ -106,13 +115,13 @@ export function SiteNav() {
             <span className="nb-menu-no">04</span>
             <span>github</span>
             <span className="nb-menu-arrow" aria-hidden="true">
-              ↗
+              <ArrowUpRight />
             </span>
           </a>
           <div className="nb-menu-foot">
             <span>say hi</span>
             <a href={`mailto:${CONTACT_EMAIL}`} onClick={closeMenu}>
-              {CONTACT_EMAIL} ↗
+              {CONTACT_EMAIL} <ArrowUpRight />
             </a>
           </div>
         </nav>

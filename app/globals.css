@@ -253,6 +253,14 @@ html.theme-fade *::after {
   color: var(--ink);
 }
 
+.doodle-arrow {
+  display: inline-block;
+  width: 0.74em;
+  height: 0.74em;
+  flex: none;
+  vertical-align: -0.04em;
+}
+
 .site-header {
   position: sticky;
   top: 0;
@@ -298,6 +306,9 @@ html.theme-fade *::after {
 
 .nb-nav-link {
   position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   padding: 4px 0;
   white-space: nowrap;
 }
@@ -320,12 +331,11 @@ html.theme-fade *::after {
   transform: scaleX(1);
 }
 
-.nb-nav-github span {
-  display: inline-block;
+.nb-nav-github .doodle-arrow {
   transition: transform 0.15s ease;
 }
 
-.nb-nav-github:hover span {
+.nb-nav-github:hover .doodle-arrow {
   transform: translate(2px, -2px);
 }
 
@@ -623,12 +633,20 @@ html.theme-fade *::after {
 }
 
 .nb-meta b {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   margin-left: 2px;
   color: var(--ink);
   font-size: 14px;
   font-weight: 400;
   line-height: 1;
   transition: transform 0.16s ease;
+}
+
+.nb-meta b .doodle-arrow {
+  width: 13px;
+  height: 13px;
 }
 
 .nb-list a:hover .nb-meta b {
@@ -776,7 +794,9 @@ html.theme-fade *::after {
 }
 
 .nb-go {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   padding-bottom: 2px;
   border-bottom: 2px solid var(--ink);
   color: var(--ink);
@@ -789,8 +809,7 @@ html.theme-fade *::after {
     border-color 0.15s ease;
 }
 
-.nb-go span {
-  display: inline-block;
+.nb-go .doodle-arrow {
   transition: transform 0.15s ease;
 }
 
@@ -799,7 +818,7 @@ html.theme-fade *::after {
   border-color: var(--accent);
 }
 
-.nb-go:hover span {
+.nb-go:hover .doodle-arrow {
   transform: translate(2px, -2px);
 }
 
@@ -937,10 +956,18 @@ html.theme-fade *::after {
 }
 
 .nb-post-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
   color: var(--ink);
-  font-family: var(--font-mono);
-  font-size: 14px;
   transition: transform 0.16s ease;
+}
+
+.nb-post-arrow .doodle-arrow {
+  width: 100%;
+  height: 100%;
 }
 
 .nb-post-list a:hover .nb-post-arrow {
@@ -1167,7 +1194,9 @@ html.theme-fade *::after {
 }
 
 .blog-back {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   margin-bottom: 46px;
   padding-bottom: 4px;
   border-bottom: 1px solid transparent;
@@ -1184,6 +1213,11 @@ html.theme-fade *::after {
 .blog-back:hover {
   color: var(--ink);
   border-color: var(--accent);
+}
+
+.blog-back .doodle-arrow {
+  width: 11px;
+  height: 11px;
 }
 
 .blog-head .nb-lede {
@@ -1277,6 +1311,9 @@ html.theme-fade *::after {
 }
 
 .blog-rss {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   padding-bottom: 2px;
   border-bottom: 1.5px solid transparent;
   color: var(--muted);
@@ -1292,6 +1329,16 @@ html.theme-fade *::after {
 .blog-rss:hover {
   color: var(--ink);
   border-color: var(--accent);
+}
+
+.blog-rss .doodle-arrow {
+  width: 11px;
+  height: 11px;
+  transition: transform 0.15s ease;
+}
+
+.blog-rss:hover .doodle-arrow {
+  transform: translate(2px, -2px);
 }
 
 .post-head {
@@ -1506,12 +1553,20 @@ html.theme-fade *::after {
 }
 
 .post-nav-link span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   color: var(--muted);
   font-family: var(--font-mono);
   font-size: 9.5px;
   font-weight: 400;
   letter-spacing: 0.1em;
   text-transform: uppercase;
+}
+
+.post-nav-link span .doodle-arrow {
+  width: 11px;
+  height: 11px;
 }
 
 .post-nav-link:hover {
@@ -1539,6 +1594,9 @@ html.theme-fade *::after {
 }
 
 .post-base a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   padding-bottom: 2px;
   border-bottom: 1px solid transparent;
   transition:
@@ -1549,6 +1607,16 @@ html.theme-fade *::after {
 .post-base a:hover {
   color: var(--ink);
   border-color: var(--accent);
+}
+
+.post-base a .doodle-arrow {
+  width: 11px;
+  height: 11px;
+  transition: transform 0.15s ease;
+}
+
+.post-base a:hover .doodle-arrow {
+  transform: translate(2px, -2px);
 }
 
 .not-found {
@@ -1750,6 +1818,9 @@ html.theme-fade *::after {
   }
 
   .nb-menu-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     margin-left: auto;
     color: var(--muted);
     font-family: var(--font-mono);
@@ -1758,6 +1829,11 @@ html.theme-fade *::after {
     transition:
       transform 0.15s ease,
       color 0.15s ease;
+  }
+
+  .nb-menu-arrow .doodle-arrow {
+    width: 16px;
+    height: 16px;
   }
 
   .nb-menu-link:hover .nb-menu-arrow {

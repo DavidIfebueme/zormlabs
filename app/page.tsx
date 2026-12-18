@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, Squiggle } from "@/components/Doodles";
+import { ArrowDown, ArrowUpRight, Squiggle } from "@/components/Doodles";
 import { InkPad } from "@/components/InkPad";
 import { ScrollFadeText } from "@/components/ScrollFadeText";
 import { formatPostDate, getAllPosts } from "@/lib/posts";
@@ -76,7 +76,7 @@ export default function HomePage() {
               <span className="nb-proj">zutility</span>
               <span className="nb-desc">pay bills with zcash</span>
               <span className="nb-meta">
-                <span>2026</span> <b aria-hidden="true">↗</b>
+                <span>2026</span> <b aria-hidden="true"><ArrowUpRight /></b>
               </span>
             </a>
           </li>
@@ -86,7 +86,7 @@ export default function HomePage() {
               <span className="nb-proj">zug</span>
               <span className="nb-desc">break the agent, take the zec</span>
               <span className="nb-meta">
-                <span>2026</span> <b aria-hidden="true">↗</b>
+                <span>2026</span> <b aria-hidden="true"><ArrowUpRight /></b>
               </span>
             </a>
           </li>
@@ -100,7 +100,7 @@ export default function HomePage() {
               <span className="nb-proj">zatboard</span>
               <span className="nb-desc">a bulletin board inside zcash memos</span>
               <span className="nb-meta">
-                <span>2026</span> <b aria-hidden="true">↗</b>
+                <span>2026</span> <b aria-hidden="true"><ArrowUpRight /></b>
               </span>
             </a>
           </li>
@@ -143,7 +143,7 @@ export default function HomePage() {
             />
             <p className="nb-tags">zcash mainnet · next.js + rust</p>
             <a className="nb-go" href="https://zutility.xyz" target="_blank" rel="noreferrer">
-              zutility.xyz <span aria-hidden="true">↗</span>
+              zutility.xyz <ArrowUpRight />
             </a>
           </div>
         </article>
@@ -176,7 +176,7 @@ export default function HomePage() {
             />
             <p className="nb-tags">zcash mainnet · react + node</p>
             <a className="nb-go" href="https://zugzec.xyz" target="_blank" rel="noreferrer">
-              zugzec.xyz <span aria-hidden="true">↗</span>
+              zugzec.xyz <ArrowUpRight />
             </a>
           </div>
         </article>
@@ -212,7 +212,7 @@ export default function HomePage() {
               target="_blank"
               rel="noreferrer"
             >
-              source on github <span aria-hidden="true">↗</span>
+              source on github <ArrowUpRight />
             </a>
           </div>
         </article>
@@ -232,7 +232,7 @@ export default function HomePage() {
                   <span className="nb-post-date">{formatPostDate(post.date)}</span>
                   <span className="nb-post-title">{post.title}</span>
                   <span className="nb-post-arrow" aria-hidden="true">
-                    ↗
+                    <ArrowUpRight />
                   </span>
                 </Link>
               </li>
@@ -242,7 +242,7 @@ export default function HomePage() {
           <p className="nb-empty">first notes are coming soon.</p>
         )}
         <Link className="nb-go nb-blog-all" href="/blog">
-          all posts <span aria-hidden="true">↗</span>
+          all posts <ArrowUpRight />
         </Link>
       </section>
 

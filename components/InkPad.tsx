@@ -217,7 +217,7 @@ export function InkPad() {
             type="button"
             onClick={() => actionsRef.current?.reset()}
           >
-            start over ↺
+            start over
           </button>
         </div>
       </div>

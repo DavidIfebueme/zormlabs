@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Squiggle } from "@/components/Doodles";
+import { ArrowLeft, ArrowUpRight, Squiggle } from "@/components/Doodles";
 import { ScrollFadeText } from "@/components/ScrollFadeText";
 import { formatPostDate, getAllPosts } from "@/lib/posts";
 import { OG_IMAGE, SITE_DESCRIPTION, SITE_NAME } from "@/lib/site";
@@ -32,7 +32,7 @@ export default function BlogPage() {
     <div className="nb-wrap blog-index">
       <header className="blog-head">
         <Link className="blog-back" href="/">
-          ← back to zormlabs
+          <ArrowLeft /> back to zormlabs
         </Link>
         <h1>
           notes from
@@ -78,10 +78,10 @@ export default function BlogPage() {
 
       <div className="blog-foot-link">
         <Link className="nb-go" href="/">
-          back to the lab <span aria-hidden="true">↗</span>
+          back to the lab <ArrowUpRight />
         </Link>
         <a className="blog-rss" href="/blog/rss.xml">
-          rss <span aria-hidden="true">↗</span>
+          rss <ArrowUpRight />
         </a>
       </div>
     </div>

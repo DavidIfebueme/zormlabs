@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "@/components/Doodles";
 import { ScrollFadeText } from "@/components/ScrollFadeText";
 import { formatPostDate, getAllPosts, getPost } from "@/lib/posts";
 import { OG_IMAGE, SITE_NAME } from "@/lib/site";
@@ -58,7 +59,7 @@ export default async function BlogPostPage({ params }: PostPageProps) {
   return (
     <article className="nb-wrap post">
       <Link className="blog-back" href="/blog">
-        ← all posts
+        <ArrowLeft /> all posts
       </Link>
 
       <header className="post-head">
@@ -78,7 +79,9 @@ export default async function BlogPostPage({ params }: PostPageProps) {
         <nav className="post-nav" aria-label="More posts">
           {newer ? (
             <Link href={`/blog/${newer.slug}`} className="post-nav-link">
-              <span>← newer</span>
+              <span>
+                <ArrowLeft /> newer
+              </span>
               {newer.title}
             </Link>
           ) : (
@@ -86,14 +89,18 @@ export default async function BlogPostPage({ params }: PostPageProps) {
           )}
           {older ? (
             <Link href={`/blog/${older.slug}`} className="post-nav-link post-nav-next">
-              <span>older →</span>
+              <span>
+                older <ArrowRight />
+              </span>
               {older.title}
             </Link>
           ) : null}
         </nav>
         <div className="post-base">
           <span>written at zormlabs</span>
-          <Link href="/blog">back to blog ↗</Link>
+          <Link href="/blog">
+            back to blog <ArrowUpRight />
+          </Link>
         </div>
       </footer>
     </article>

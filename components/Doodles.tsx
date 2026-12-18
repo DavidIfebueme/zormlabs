@@ -43,3 +43,79 @@ export function ArrowDown(props: SVGProps<SVGSVGElement>) {
     </svg>
   );
 }
+
+const smallArrowStroke = {
+  fill: "none",
+  stroke: "currentColor",
+  strokeWidth: 2.1,
+  strokeLinecap: "round",
+  strokeLinejoin: "round",
+} as const;
+
+export function ArrowUpRight(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      viewBox="0 0 20 20"
+      aria-hidden="true"
+      focusable="false"
+      className="doodle-arrow"
+      {...props}
+    >
+      <path
+        d="M4.8 15.6C8.1 12.2 11.9 8.1 15.4 4.7M8.6 4.3c2.4-.2 4.7-.1 6.9.1.1 2.3.1 4.5-.2 6.8"
+        {...smallArrowStroke}
+      />
+    </svg>
+  );
+}
+
+export function ArrowDownSmall(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      viewBox="0 0 20 20"
+      aria-hidden="true"
+      focusable="false"
+      className="doodle-arrow"
+      {...props}
+    >
+      <path
+        d="M10 3.6c.2 4.2.2 8.1 0 12.5M4.9 11.1c1.7 1.5 3.4 3.2 5.1 5.1 1.7-1.9 3.4-3.6 5.1-5.1"
+        {...smallArrowStroke}
+      />
+    </svg>
+  );
+}
+
+export function ArrowLeft(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      viewBox="0 0 20 20"
+      aria-hidden="true"
+      focusable="false"
+      className="doodle-arrow"
+      {...props}
+    >
+      <path
+        d="M16.2 10.1c-4.1.2-8 .1-12.4 0M8.1 5c-1.6 1.6-3.3 3.3-5 5.1 1.7 1.7 3.4 3.4 5 5"
+        {...smallArrowStroke}
+      />
+    </svg>
+  );
+}
+
+export function ArrowRight(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      viewBox="0 0 20 20"
+      aria-hidden="true"
+      focusable="false"
+      className="doodle-arrow"
+      {...props}
+    >
+      <path
+        d="M3.8 10.1c4.1.1 8.1.1 12.3-.1M11.9 5c1.6 1.6 3.3 3.3 5 5.1-1.7 1.7-3.4 3.4-5 5"
+        {...smallArrowStroke}
+      />
+    </svg>
+  );
+}

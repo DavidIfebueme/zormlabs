@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ArrowUpRight } from "@/components/Doodles";
 import { CONTACT_EMAIL, GITHUB_URL } from "@/lib/site";
 
 export function SiteFooter() {
@@ -12,13 +13,13 @@ export function SiteFooter() {
         </p>
         <div className="nb-links">
           <a href={`mailto:${CONTACT_EMAIL}`}>
-            {CONTACT_EMAIL} <span aria-hidden="true">↗</span>
+            {CONTACT_EMAIL} <ArrowUpRight />
           </a>
           <a href={GITHUB_URL} target="_blank" rel="noreferrer">
-            github <span aria-hidden="true">↗</span>
+            github <ArrowUpRight />
           </a>
           <Link href="/blog">
-            blog <span aria-hidden="true">↗</span>
+            blog <ArrowUpRight />
           </Link>
         </div>
         <div className="nb-base">

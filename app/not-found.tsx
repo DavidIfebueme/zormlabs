@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ArrowUpRight } from "@/components/Doodles";
 
 export default function NotFound() {
   return (
@@ -7,7 +8,7 @@ export default function NotFound() {
       <h1>this page wandered off.</h1>
       <p className="nb-lede">we looked under the bench. it isn&apos;t there.</p>
       <Link className="nb-go" href="/">
-        back to zormlabs <span aria-hidden="true">↗</span>
+        back to zormlabs <ArrowUpRight />
       </Link>
     </div>
   );
